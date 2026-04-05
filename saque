@@ -1,0 +1,8 @@
+saldo = 200
+
+saque = int(input(f'informe o valor do saque:'))
+
+if saque > saldo:
+    print(False)
+else:
+    print(True)
