@@ -1,0 +1,22 @@
+nome = str(input("qual o seu nome? "))
+peso = float(input("qual seu peso? "))
+altura = float(input("qual sua altura? "))
+
+
+imc = peso  /  ( altura **2 )
+
+print(f'Ola {nome} , seu peso e {peso} e sua idade {altura}cm')
+
+print(f"seu IMC e {imc: .2f}")
+
+if imc < 18.5:
+    print("abaixo do ideal")
+
+elif imc < 25:
+    print("voce esta no peso ideal")
+
+elif imc < 30:
+    print(" voce esta com sobrepeso")
+
+else:
+    print("voce esta com obesidade")
